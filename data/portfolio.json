@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T16:58:28.157351",
+  "generatedAt": "2026-12-16T23:23:48.481416",
   "summary": {
     "totalInvested": 359987.25,
-    "totalValue": 376544.06,
-    "totalGain": 16556.81,
-    "gainPct": 4.6,
-    "xirr": 4.89,
+    "totalValue": 376870.91,
+    "totalGain": 16883.66,
+    "gainPct": 4.69,
+    "xirr": 4.99,
     "fundCount": 3,
     "txnCount": 9
   },
@@ -20,12 +20,12 @@
       "color": "#3d8bff",
       "units": 6147.623100000001,
       "invested": 254987.25,
-      "liveNAV": 43.8844,
-      "liveValue": 269784.75,
-      "navDate": "15-12-2026",
+      "liveNAV": 43.934,
+      "liveValue": 270089.67,
+      "navDate": "16-12-2026",
       "portfolioPct": 70.8,
-      "gain": 14797.5,
-      "gainPct": 5.8,
+      "gain": 15102.42,
+      "gainPct": 5.92,
       "avgNAV": 41.4774
     },
     {
@@ -56,12 +56,12 @@
       "color": "#34d399",
       "units": 2192.955,
       "invested": 55000.0,
-      "liveNAV": 25.99,
-      "liveValue": 56994.9,
-      "navDate": "15-12-2026",
+      "liveNAV": 26.0,
+      "liveValue": 57016.83,
+      "navDate": "16-12-2026",
       "portfolioPct": 15.3,
-      "gain": 1994.9,
-      "gainPct": 3.63,
+      "gain": 2016.83,
+      "gainPct": 3.67,
       "avgNAV": 25.0803
     }
   ],
