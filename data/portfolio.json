@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T23:25:49.231260",
+  "generatedAt": "2026-12-24T03:38:01.334510",
   "summary": {
     "totalInvested": 359987.25,
     "totalValue": 376866.91,
     "totalGain": 16879.66,
     "gainPct": 4.69,
-    "xirr": 4.88,
+    "xirr": 4.87,
     "fundCount": 3,
     "txnCount": 9
   },
